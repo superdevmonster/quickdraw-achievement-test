@@ -14,3 +14,11 @@ This learning checklist builds on [IB-Dev227’s deployment checklist draft](htt
 4. Test one important user workflow from start to finish.
 5. If a check fails, pause the rollout and follow the service’s rollback procedure.
 6. Record the checks, results, and any follow-up issue.
+
+## Post-deployment monitoring
+
+Agree on an observation window and an owner before rollout. During that window:
+
+- Compare error rate, latency, and resource saturation with the pre-deployment baseline.
+- Confirm health checks and alerts stay green, and follow the rollback plan if a threshold is breached.
+- Record the deployed version, observation window, results, and any follow-up actions.
