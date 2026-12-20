@@ -22,3 +22,5 @@ Agree on an observation window and an owner before rollout. During that window:
 - Compare error rate, latency, and resource saturation with the pre-deployment baseline.
 - Confirm health checks and alerts stay green, and follow the rollback plan if a threshold is breached.
 - Record the deployed version, observation window, results, and any follow-up actions.
+
+- Keep the rollback owner reachable until the observation window ends.
